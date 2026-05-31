@@ -42,3 +42,9 @@ The program also handles division by zero to prevent errors.
 * Logical Operators
 * Multiple Assignment
 * if-else Conditions
+
+## Language Used
+
+This project is made using:
+
+* Python
